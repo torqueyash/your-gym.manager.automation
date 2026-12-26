@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { NavLink, useNavigate } from 'react-router-dom';
-import { Dumbbell, PanelLeftClose, PanelLeftOpen, UserCog, User, LogOut } from 'lucide-react';
+import { PanelLeftClose, PanelLeftOpen, UserCog, User, LogOut } from 'lucide-react';
 import { memberNav, ownerNav } from './MobileBottomNavigation';
 import { useApp } from '@/hooks/useApp';
+import { gymInfo } from '@/mock-data/gymInfo';
 
 export default function ResponsiveSidebar() {
   const [collapsed, setCollapsed] = useState(false);
@@ -20,13 +21,11 @@ export default function ResponsiveSidebar() {
       className={`hidden lg:flex flex-col fixed inset-y-0 left-0 z-50 bg-ink-900 border-r border-white/[0.06] transition-[width] duration-300 ${collapsed ? 'w-[76px]' : 'w-64'}`}
     >
       <div className="flex items-center gap-3 h-16 px-5 shrink-0">
-        <span className="w-9 h-9 rounded-xl bg-lime text-ink-950 flex items-center justify-center shrink-0">
-          <Dumbbell size={20} strokeWidth={2.6} />
-        </span>
+        <img src="/sk_fitness_logo.jpg" alt="SK Fitness logo" className="w-9 h-9 rounded-xl object-cover shrink-0" />
         {!collapsed && (
           <div className="min-w-0">
-            <p className="font-extrabold text-sm leading-tight truncate">IRON HOUSE</p>
-            <p className="text-[10px] font-bold tracking-[0.2em] text-lime">FITNESS</p>
+            <p className="font-extrabold text-sm leading-tight truncate">{gymInfo.name.toUpperCase()}</p>
+            <p className="text-[10px] font-bold tracking-[0.2em] text-lime">GOVANDI EAST</p>
           </div>
         )}
       </div>

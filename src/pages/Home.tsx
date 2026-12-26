@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Crown, Flame, Wallet, CalendarCheck, IdCard, ChevronRight, Dumbbell, Clock, ListChecks, Play, PhoneCall, BadgeCheck, TrendingUp } from 'lucide-react';
+import { Crown, Flame, Wallet, CalendarCheck, IdCard, ChevronRight, Dumbbell, Clock, ListChecks, PhoneCall, BadgeCheck, TrendingUp } from 'lucide-react';
 import Card from '@/components/Card';
 import SectionCard from '@/components/SectionCard';
 import StatusBadge from '@/components/StatusBadge';
@@ -27,7 +27,7 @@ export default function Home() {
           </div>
           <div className="min-w-0">
             <p className="text-xs font-bold text-gray-500 tracking-wide">GOOD MORNING</p>
-            <h1 className="text-xl sm:text-2xl font-extrabold truncate">{memberName}! 💪</h1>
+            <h1 className="text-xl sm:text-2xl font-extrabold truncate">{memberName}!</h1>
           </div>
         </div>
         <div className="flex items-center gap-2.5">
@@ -48,7 +48,7 @@ export default function Home() {
           <div className="rounded-2xl bg-gradient-to-br from-ink-800 to-ink-900 border border-white/[0.06] p-5">
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="text-[11px] font-bold tracking-widest text-gray-500">PREMIUM MONTHLY</p>
+                <p className="text-[11px] font-bold tracking-widest text-gray-500">WITH CARDIO · 1 MONTH</p>
                 <p className="text-2xl font-extrabold mt-1 tracking-tight">GYM-1024</p>
               </div>
               <BadgeCheck size={30} className="text-lime shrink-0" />
@@ -91,7 +91,7 @@ export default function Home() {
         <SectionCard icon={<Wallet size={18} />} title="Fees Summary" delay={140} action={<StatusBadge status="paid" />}>
           <div className="flex items-end justify-between">
             <div>
-              <p className="text-[11px] font-bold tracking-widest text-gray-500">DECEMBER 2026</p>
+              <p className="text-[11px] font-bold tracking-widest text-gray-500">SK FITNESS · DECEMBER 2026</p>
               <p className="text-3xl font-extrabold tracking-tight mt-1">{inr(1500)}</p>
             </div>
             <Link to="/fees" className="w-11 h-11 rounded-full bg-ink-800 border border-white/10 flex items-center justify-center text-lime hover:bg-ink-700 transition-colors" aria-label="View fees">

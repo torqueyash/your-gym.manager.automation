@@ -11,18 +11,18 @@ export interface Member {
 }
 
 export const members: Member[] = [
-  { id: 'GYM-1024', name: 'Alex Mercer', mobile: '+91 98450 11223', plan: 'Premium Monthly', joinDate: '12 Jan 2025', expiry: '31 Dec 2026', feeStatus: 'paid', active: true, visitsThisMonth: 18 },
-  { id: 'GYM-1025', name: 'Priya Sharma', mobile: '+91 98111 45678', plan: 'Premium Monthly', joinDate: '03 Feb 2025', expiry: '28 Jan 2027', feeStatus: 'paid', active: true, visitsThisMonth: 22 },
-  { id: 'GYM-1026', name: 'Rahul Verma', mobile: '+91 99001 23456', plan: 'Standard Quarterly', joinDate: '18 Mar 2025', expiry: '18 Mar 2027', feeStatus: 'pending', active: true, visitsThisMonth: 11 },
-  { id: 'GYM-1027', name: 'Sana Iqbal', mobile: '+91 97654 98765', plan: 'Premium Yearly', joinDate: '27 Apr 2025', expiry: '27 Apr 2027', feeStatus: 'paid', active: true, visitsThisMonth: 25 },
-  { id: 'GYM-1028', name: 'Vikram Singh', mobile: '+91 98222 33445', plan: 'Standard Monthly', joinDate: '09 May 2025', expiry: '09 Dec 2026', feeStatus: 'overdue', active: false, visitsThisMonth: 2 },
-  { id: 'GYM-1029', name: 'Meera Nair', mobile: '+91 97400 55667', plan: 'Premium Monthly', joinDate: '15 Jun 2025', expiry: '15 Jan 2027', feeStatus: 'paid', active: true, visitsThisMonth: 19 },
-  { id: 'GYM-1030', name: 'Arjun Patel', mobile: '+91 96321 77889', plan: 'Standard Monthly', joinDate: '02 Jul 2025', expiry: '02 Jan 2027', feeStatus: 'pending', active: true, visitsThisMonth: 14 },
-  { id: 'GYM-1031', name: 'Divya Rao', mobile: '+91 95507 88990', plan: 'Premium Quarterly', joinDate: '21 Aug 2025', expiry: '21 Feb 2027', feeStatus: 'paid', active: true, visitsThisMonth: 20 },
-  { id: 'GYM-1032', name: 'Karan Malhotra', mobile: '+91 94455 66778', plan: 'Standard Monthly', joinDate: '30 Sep 2025', expiry: '30 Dec 2026', feeStatus: 'overdue', active: false, visitsThisMonth: 4 },
-  { id: 'GYM-1033', name: 'Ananya Das', mobile: '+91 93330 12309', plan: 'Premium Yearly', joinDate: '14 Oct 2025', expiry: '14 Oct 2027', feeStatus: 'paid', active: true, visitsThisMonth: 23 },
-  { id: 'GYM-1034', name: 'Rohit Kulkarni', mobile: '+91 92224 45671', plan: 'Standard Quarterly', joinDate: '05 Nov 2025', expiry: '05 Mar 2027', feeStatus: 'pending', active: true, visitsThisMonth: 9 },
-  { id: 'GYM-1035', name: 'Nisha Fernandes', mobile: '+91 91117 33458', plan: 'Premium Monthly', joinDate: '22 Nov 2025', expiry: '22 Jan 2027', feeStatus: 'paid', active: true, visitsThisMonth: 17 },
+  { id: 'GYM-1024', name: 'Alex Mercer', mobile: '+91 98450 11223', plan: 'With Cardio · 1 Month', joinDate: '12 Jan 2025', expiry: '31 Dec 2026', feeStatus: 'paid', active: true, visitsThisMonth: 18 },
+  { id: 'GYM-1025', name: 'Priya Sharma', mobile: '+91 98111 45678', plan: 'With Cardio · 1 Month', joinDate: '03 Feb 2025', expiry: '28 Jan 2027', feeStatus: 'paid', active: true, visitsThisMonth: 22 },
+  { id: 'GYM-1026', name: 'Rahul Verma', mobile: '+91 99001 23456', plan: 'Without Cardio · 3 Months', joinDate: '18 Mar 2025', expiry: '18 Mar 2027', feeStatus: 'pending', active: true, visitsThisMonth: 11 },
+  { id: 'GYM-1027', name: 'Sana Iqbal', mobile: '+91 97654 98765', plan: 'With Cardio · 1 Year', joinDate: '27 Apr 2025', expiry: '27 Apr 2027', feeStatus: 'paid', active: true, visitsThisMonth: 25 },
+  { id: 'GYM-1028', name: 'Vikram Singh', mobile: '+91 98222 33445', plan: 'Without Cardio · 1 Month', joinDate: '09 May 2025', expiry: '09 Dec 2026', feeStatus: 'overdue', active: false, visitsThisMonth: 2 },
+  { id: 'GYM-1029', name: 'Meera Nair', mobile: '+91 97400 55667', plan: 'With Cardio · 1 Month', joinDate: '15 Jun 2025', expiry: '15 Jan 2027', feeStatus: 'paid', active: true, visitsThisMonth: 19 },
+  { id: 'GYM-1030', name: 'Arjun Patel', mobile: '+91 96321 77889', plan: 'Without Cardio · 1 Month', joinDate: '02 Jul 2025', expiry: '02 Jan 2027', feeStatus: 'pending', active: true, visitsThisMonth: 14 },
+  { id: 'GYM-1031', name: 'Divya Rao', mobile: '+91 95507 88990', plan: 'With Cardio · 3 Months', joinDate: '21 Aug 2025', expiry: '21 Feb 2027', feeStatus: 'paid', active: true, visitsThisMonth: 20 },
+  { id: 'GYM-1032', name: 'Karan Malhotra', mobile: '+91 94455 66778', plan: 'Without Cardio · 1 Month', joinDate: '30 Sep 2025', expiry: '30 Dec 2026', feeStatus: 'overdue', active: false, visitsThisMonth: 4 },
+  { id: 'GYM-1033', name: 'Ananya Das', mobile: '+91 93330 12309', plan: 'With Cardio · 1 Year', joinDate: '14 Oct 2025', expiry: '14 Oct 2027', feeStatus: 'paid', active: true, visitsThisMonth: 23 },
+  { id: 'GYM-1034', name: 'Rohit Kulkarni', mobile: '+91 92224 45671', plan: 'Without Cardio · 3 Months', joinDate: '05 Nov 2025', expiry: '05 Mar 2027', feeStatus: 'pending', active: true, visitsThisMonth: 9 },
+  { id: 'GYM-1035', name: 'Nisha Fernandes', mobile: '+91 91117 33458', plan: 'With Cardio · 1 Month', joinDate: '22 Nov 2025', expiry: '22 Jan 2027', feeStatus: 'paid', active: true, visitsThisMonth: 17 },
 ];
 
 export interface PaymentRecord {

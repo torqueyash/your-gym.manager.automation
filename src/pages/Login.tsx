@@ -1,15 +1,16 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Dumbbell, Eye, EyeOff, Mail, Lock, ArrowRight, CheckCircle2 } from 'lucide-react';
+import { Eye, EyeOff, Mail, Lock, ArrowRight, CheckCircle2 } from 'lucide-react';
 import Button from '@/components/Button';
 import { useApp } from '@/hooks/useApp';
+import { gymInfo } from '@/mock-data/gymInfo';
 
 export default function Login() {
   const { login, memberName } = useApp();
   const navigate = useNavigate();
   const [showPassword, setShowPassword] = useState(false);
   const [remember, setRemember] = useState(true);
-  const [contact, setContact] = useState('alex@ironhouse.fit');
+  const [contact, setContact] = useState('alex@skfitness.fit');
   const [password, setPassword] = useState('ironhouse');
   const [errors, setErrors] = useState<{ contact?: string; password?: string }>({});
   const [loading, setLoading] = useState(false);
@@ -42,7 +43,7 @@ export default function Login() {
     <div className="relative min-h-screen flex flex-col">
       <div
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: 'url(https://images.pexels.com/photos/1552252/pexels-photo-1552252.jpeg?auto=compress&cs=tinysrgb&w=1400)' }}
+        style={{ backgroundImage: `url(${gymInfo.owner.image})` }}
       />
       <div className="absolute inset-0 bg-ink-950/80" />
       <div className="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/60 to-ink-950/40" />
@@ -50,11 +51,10 @@ export default function Login() {
       <div className="relative flex-1 flex flex-col items-center justify-center px-5 py-10">
         <div className="w-full max-w-sm animate-fade-up">
           <div className="flex flex-col items-center text-center mb-8">
-            <span className="w-16 h-16 rounded-2xl bg-lime text-ink-950 flex items-center justify-center shadow-glow">
-              <Dumbbell size={32} strokeWidth={2.6} />
-            </span>
-            <h1 className="mt-4 text-xl font-extrabold tracking-wide">IRON HOUSE FITNESS</h1>
-            <p className="text-[11px] font-bold tracking-[0.3em] text-lime mt-1">TRAIN STRONG. LIVE STRONG.</p>
+            <img src="/sk_fitness_logo.jpg" alt="SK Fitness logo" className="w-20 h-20 rounded-2xl object-cover shadow-glow" />
+            <h1 className="mt-4 text-xl font-extrabold tracking-wide">{gymInfo.name.toUpperCase()}</h1>
+            <p className="text-[11px] font-bold tracking-[0.2em] text-lime mt-1">{gymInfo.tagline.toUpperCase()}</p>
+            <p className="text-xs text-gray-400 font-semibold mt-2">{gymInfo.address}</p>
           </div>
 
           <div className="bg-ink-850/90 backdrop-blur border border-white/10 rounded-card shadow-card p-6 sm:p-7">
@@ -152,7 +152,7 @@ export default function Login() {
         </div>
       </div>
 
-      <p className="relative text-center text-[11px] text-gray-600 pb-6">© 2026 Iron House Fitness · Prototype</p>
+      <p className="relative text-center text-[11px] text-gray-600 pb-6">© 2026 {gymInfo.name} · Prototype</p>
     </div>
   );
 }

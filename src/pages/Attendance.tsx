@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CalendarCheck, Flame, Target, Percent, ChevronLeft, ChevronRight, CheckCircle2, XCircle, Loader2 } from 'lucide-react';
+import { CalendarCheck, Flame, Target, Percent, ChevronLeft, ChevronRight, CheckCircle2, XCircle, Loader2, Clock } from 'lucide-react';
 import SectionCard from '@/components/SectionCard';
 import Card from '@/components/Card';
 import StatusBadge from '@/components/StatusBadge';
@@ -7,6 +7,7 @@ import Button from '@/components/Button';
 import { useToast } from '@/components/Toast';
 import { useApp } from '@/hooks/useApp';
 import { presentDays, attendanceHistory } from '@/mock-data/mockData';
+import { gymInfo } from '@/mock-data/gymInfo';
 const WEEKDAYS = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'];
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const TODAY = { year: 2026, month: 11, day: 10 }; // 10 Dec 2026
@@ -26,6 +27,25 @@ function Stat({ icon, value, label, delay }: { icon: React.ReactNode; value: str
         <span className="w-9 h-9 rounded-xl bg-lime/10 text-lime flex items-center justify-center">{icon}</span>
         <p className="text-2xl font-extrabold tracking-tight mt-3">{value}</p>
         <p className="text-[11px] font-bold text-gray-500 mt-0.5">{label}</p>
+      </div>
+    </Card>
+  );
+}
+
+function SessionHours() {
+  return (
+    <Card className="p-4 border-lime/15 animate-fade-up">
+      <div className="flex items-center gap-2 mb-3">
+        <Clock size={16} className="text-lime" />
+        <p className="text-xs font-extrabold tracking-widest text-gray-400">GYM HOURS</p>
+      </div>
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+        {gymInfo.hours.map((item) => (
+          <div key={item.label} className={`rounded-xl px-3 py-2.5 ${item.label === 'Sunday' ? 'bg-red-500/10 border border-red-500/20' : item.label === 'Break' ? 'bg-ink-800 border border-white/[0.05]' : 'bg-lime/10 border border-lime/15'}`}>
+            <p className="text-[11px] font-extrabold">{item.label}</p>
+            <p className={`text-[11px] font-bold mt-1 ${item.label === 'Sunday' ? 'text-red-300' : 'text-gray-400'}`}>{item.time}</p>
+          </div>
+        ))}
       </div>
     </Card>
   );
@@ -68,6 +88,8 @@ export default function Attendance() {
         <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">My Attendance</h1>
         <p className="text-sm text-gray-400 font-semibold mt-1">Stay consistent. Keep progressing.</p>
       </header>
+
+      <SessionHours />
 
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
         <Stat icon={<CalendarCheck size={18} />} value="18" label="Visits this month" delay={0} />
@@ -132,7 +154,7 @@ export default function Attendance() {
             <Card className="p-5 border-lime/20 animate-fade-up" >
               <div style={{ animationDelay: '160ms' }}>
                 <p className="font-extrabold">Today's check-in</p>
-                <p className="text-xs text-gray-500 font-semibold mt-1">Morning Session · 6:00 – 10:00 AM</p>
+                <p className="text-xs text-gray-500 font-semibold mt-1">Morning 6:00 AM – 12:00 PM · Evening 3:00 PM – 10:00 PM</p>
                 <Button label="Mark Today's Attendance" className="w-full mt-4" onClick={checkIn} loading={checkingIn} disabled={checkingIn} />
               </div>
             </Card>

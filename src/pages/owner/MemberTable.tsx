@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react';
-import { Search, Users, Plus, Eye, IndianRupee, Filter } from 'lucide-react';
+import { Search, Users, Eye, Filter } from 'lucide-react';
 import Card from '@/components/Card';
 import StatusBadge from '@/components/StatusBadge';
 import Modal from '@/components/Modal';
 import Button from '@/components/Button';
 import { useToast } from '@/components/Toast';
-import { members, inr, type Member } from '@/mock-data/mockData';
+import { members, type Member } from '@/mock-data/mockData';
 
 type FilterKey = 'all' | 'active' | 'inactive' | 'pending';
 
@@ -186,7 +186,7 @@ export default function MemberTable() {
 function AddMemberModal({ open, onClose, onAdded }: { open: boolean; onClose: () => void; onAdded: (name: string) => void }) {
   const [name, setName] = useState('');
   const [mobile, setMobile] = useState('');
-  const [plan, setPlan] = useState('Premium Monthly');
+  const [plan, setPlan] = useState('With Cardio · 1 Month');
   const [error, setError] = useState('');
   const [saving, setSaving] = useState(false);
 
@@ -220,11 +220,11 @@ function AddMemberModal({ open, onClose, onAdded }: { open: boolean; onClose: ()
         <div>
           <label className="block text-xs font-bold text-gray-400 mb-1.5">Membership plan</label>
           <select value={plan} onChange={(e) => setPlan(e.target.value)} className={inputCls + ' [color-scheme:dark]'}>
-            <option>Premium Monthly</option>
-            <option>Premium Quarterly</option>
-            <option>Premium Yearly</option>
-            <option>Standard Monthly</option>
-            <option>Standard Quarterly</option>
+            <option>With Cardio · 1 Month</option>
+            <option>With Cardio · 3 Months</option>
+            <option>With Cardio · 1 Year</option>
+            <option>Without Cardio · 1 Month</option>
+            <option>Without Cardio · 3 Months</option>
           </select>
         </div>
         {error && <p className="text-xs text-red-400 font-semibold">{error}</p>}
