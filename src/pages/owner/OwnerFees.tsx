@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Wallet, CheckCircle2, Clock, AlertTriangle, BellRing, IndianRupee } from 'lucide-react';
+import { Wallet, CheckCircle2, Clock, AlertTriangle, Eye, Plus, BellRing, IndianRupee } from 'lucide-react';
 import Card from '@/components/Card';
 import StatusBadge from '@/components/StatusBadge';
 import Modal from '@/components/Modal';
@@ -63,7 +63,7 @@ export default function OwnerFees() {
             </select>
           </div>
           <div className="flex justify-between items-center rounded-2xl bg-ink-800 border border-white/[0.06] p-4">
-            <span className="text-sm text-gray-400 font-semibold">Amount (With Cardio · 1 Month)</span>
+            <span className="text-sm text-gray-400 font-semibold">Amount (Premium Monthly)</span>
             <span className="font-extrabold text-lime text-lg">{inr(1500)}</span>
           </div>
           <Button label={saving ? 'Saving…' : 'Record Payment'} className="w-full" onClick={record} loading={saving} disabled={saving} />

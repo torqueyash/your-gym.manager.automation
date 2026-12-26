@@ -5,7 +5,7 @@ import { useApp } from '@/hooks/useApp';
 import { useToast } from '@/components/Toast';
 
 const notifications = [
-  { title: 'Membership renewed', body: 'With Cardio plan active until 31 Dec 2026.', time: '2h ago' },
+  { title: 'Membership renewed', body: 'Premium Monthly active until 31 Dec 2026.', time: '2h ago' },
   { title: 'Fee payment received', body: '₹1,500 received for December 2026.', time: '1d ago' },
   { title: 'Streak milestone', body: '5-day streak. Keep it going!', time: '2d ago' },
 ];
@@ -77,7 +77,7 @@ export function ProfileMenu() {
         <div className="absolute right-0 mt-2 w-60 bg-ink-850 border border-white/10 rounded-2xl shadow-card animate-scale-in overflow-hidden z-50">
           <div className="px-4 py-3 border-b border-white/[0.06]">
             <p className="font-bold text-sm">{memberName} Mercer</p>
-            <p className="text-xs text-gray-500">GYM-1024 · With Cardio · 1 Month</p>
+            <p className="text-xs text-gray-500">GYM-1024 · Premium Monthly</p>
           </div>
           <div className="p-1.5">
             <button onClick={() => { navigate('/profile'); close(); }} className="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-bold text-gray-300 hover:bg-ink-800 hover:text-white transition-colors">
